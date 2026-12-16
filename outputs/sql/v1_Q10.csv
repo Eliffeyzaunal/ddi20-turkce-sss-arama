@@ -1,0 +1,9 @@
+method,misses
+LTR,18
+Char TF-IDF,19
+BM25,20
+RRF,21
+RRF without LSA,21
+TF-IDF unigram,27
+TF-IDF,29
+LSA,43

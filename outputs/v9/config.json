@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "db_sha256": "b8660732185b0b6d2b65ec262274110b6321944013491b5209337d20c66a79a6",
+  "index_manifest_sha256": "a76eddc655e420da172197d04acc3c7dab231f1952edcc16b2a67007fa7b12d2",
+  "setting_id": "fixed_0.15",
+  "threshold": 0.61,
+  "selected_on": "gold_queries valid + constructed calibration probes"
+}

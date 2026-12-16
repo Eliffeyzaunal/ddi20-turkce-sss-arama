@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "v15_config_sha256": "d472ee7aa74dd25a341bed4a39c2b79e04cae564d3fde4bd277d80beee9ff38b",
+  "gate_code_sha256": "2b6733362aaf016f6dce8b5a42998128d228896e1855485d7e504f20db5be5ec",
+  "selected": {
+    "kind": "joint",
+    "q_min": 0.65,
+    "anchor_min": 0.15,
+    "q_strong": 0.75,
+    "support_min": 0.55
+  },
+  "dev_n": 58,
+  "cal_n": 12,
+  "dev_baseline_accepted": 57,
+  "dev_lost": 0,
+  "baseline_cal_rejected": 6,
+  "cal_rejected": 7,
+  "calibration_improved": true,
+  "limitations": "Constructed scope challenges, not verified negatives; no guarantee on new queries. Reject-only gate preserves every baseline accepted development query. No final benchmark used."
+}

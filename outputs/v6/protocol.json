@@ -1,0 +1,18 @@
+{
+  "version": "answer_only_ablation_v1",
+  "db_sha256": "b8660732185b0b6d2b65ec262274110b6321944013491b5209337d20c66a79a6",
+  "query_ids_sha256": "6773ffdb7d43627cf6713e372d415be8295234134213c0e7520d20673db8aff7",
+  "n_docs": 94385,
+  "n_queries": 1931,
+  "model": "ytu-ce-cosmos/turkish-e5-large",
+  "reranker": "BAAI/bge-reranker-v2-m3",
+  "max_seq_length": 192,
+  "k": 100,
+  "label": "original pair ID; no manual/AI approval; previously explored validation split",
+  "fields": "answer only",
+  "tie_break": "ascending doc_id",
+  "fusion": "fixed equal weights, RRF k=60, input top 100",
+  "rank_first_zero": "not retrieved within top 100",
+  "reference": "https://huggingface.co/datasets/clips/mfaq",
+  "limits": "Exact pair ID labels omit alternate relevant answers. Page scope assumes known source. Not a paraphrase test or new blind test. Pretraining overlap unknown. No tuning on evaluation results. Reranking global only."
+}

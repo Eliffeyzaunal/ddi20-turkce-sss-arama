@@ -1,0 +1,478 @@
+{
+  "run_id": "f733ee25099607de8f8cd54bd48f6a2f389c5c2d024163882be6873ebbd9e7df",
+  "queries": 110,
+  "requests": 440,
+  "method_summary": [
+    {
+      "mode": "auto",
+      "cohort": "natural_rephrase",
+      "n": 50,
+      "hit1": 0.7,
+      "hit5": 0.98,
+      "mrr5": 0.83,
+      "coverage": 0.98,
+      "abstained": 1,
+      "contrast_precedes": null,
+      "ce_fraction": 0.54,
+      "uncached_n": 43,
+      "median_uncached_http_ms": 5357.775000000402
+    },
+    {
+      "mode": "auto",
+      "cohort": "controlled_typo",
+      "n": 20,
+      "hit1": 0.75,
+      "hit5": 0.95,
+      "mrr5": 0.85,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.6,
+      "uncached_n": 15,
+      "median_uncached_http_ms": 7118.814900000871
+    },
+    {
+      "mode": "auto",
+      "cohort": "contrast",
+      "n": 20,
+      "hit1": 0.75,
+      "hit5": 1.0,
+      "mrr5": 0.8366666666666667,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": 2,
+      "ce_fraction": 0.5,
+      "uncached_n": 17,
+      "median_uncached_http_ms": 6193.604200001573
+    },
+    {
+      "mode": "auto",
+      "cohort": "scope_probe",
+      "n": 20,
+      "hit1": null,
+      "hit5": null,
+      "mrr5": null,
+      "coverage": 0.3,
+      "abstained": 14,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 15,
+      "median_uncached_http_ms": 6541.959399997722
+    },
+    {
+      "mode": "auto",
+      "cohort": "positive_all",
+      "n": 90,
+      "hit1": 0.7222222222222222,
+      "hit5": 0.9777777777777777,
+      "mrr5": 0.835925925925926,
+      "coverage": 0.9888888888888889,
+      "abstained": 1,
+      "contrast_precedes": null,
+      "ce_fraction": 0.5444444444444444,
+      "uncached_n": 75,
+      "median_uncached_http_ms": 5947.401699999318
+    },
+    {
+      "mode": "fast",
+      "cohort": "natural_rephrase",
+      "n": 50,
+      "hit1": 0.64,
+      "hit5": 0.92,
+      "mrr5": 0.7616666666666667,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.0,
+      "uncached_n": 50,
+      "median_uncached_http_ms": 1460.8733499990194
+    },
+    {
+      "mode": "fast",
+      "cohort": "controlled_typo",
+      "n": 20,
+      "hit1": 0.55,
+      "hit5": 0.95,
+      "mrr5": 0.7416666666666667,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 1587.6762499992765
+    },
+    {
+      "mode": "fast",
+      "cohort": "contrast",
+      "n": 20,
+      "hit1": 0.7,
+      "hit5": 0.9,
+      "mrr5": 0.7791666666666667,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": 2,
+      "ce_fraction": 0.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 1557.8794999983074
+    },
+    {
+      "mode": "fast",
+      "cohort": "scope_probe",
+      "n": 20,
+      "hit1": null,
+      "hit5": null,
+      "mrr5": null,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 1630.5554499995196
+    },
+    {
+      "mode": "fast",
+      "cohort": "positive_all",
+      "n": 90,
+      "hit1": 0.6333333333333333,
+      "hit5": 0.9222222222222223,
+      "mrr5": 0.7611111111111111,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.0,
+      "uncached_n": 90,
+      "median_uncached_http_ms": 1492.4224500009586
+    },
+    {
+      "mode": "detailed",
+      "cohort": "natural_rephrase",
+      "n": 50,
+      "hit1": 0.72,
+      "hit5": 1.0,
+      "mrr5": 0.845,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 50,
+      "median_uncached_http_ms": 9337.30315000139
+    },
+    {
+      "mode": "detailed",
+      "cohort": "controlled_typo",
+      "n": 20,
+      "hit1": 0.8,
+      "hit5": 0.95,
+      "mrr5": 0.875,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 8974.691999997958
+    },
+    {
+      "mode": "detailed",
+      "cohort": "contrast",
+      "n": 20,
+      "hit1": 0.7,
+      "hit5": 1.0,
+      "mrr5": 0.8033333333333333,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": 3,
+      "ce_fraction": 1.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 8465.303999999378
+    },
+    {
+      "mode": "detailed",
+      "cohort": "scope_probe",
+      "n": 20,
+      "hit1": null,
+      "hit5": null,
+      "mrr5": null,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 20,
+      "median_uncached_http_ms": 6494.163199999093
+    },
+    {
+      "mode": "detailed",
+      "cohort": "positive_all",
+      "n": 90,
+      "hit1": 0.7333333333333333,
+      "hit5": 0.9888888888888889,
+      "mrr5": 0.8424074074074074,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 90,
+      "median_uncached_http_ms": 9099.889299999631
+    },
+    {
+      "mode": "scope",
+      "cohort": "natural_rephrase",
+      "n": 50,
+      "hit1": 0.7,
+      "hit5": 0.98,
+      "mrr5": 0.83,
+      "coverage": 0.98,
+      "abstained": 1,
+      "contrast_precedes": null,
+      "ce_fraction": 0.54,
+      "uncached_n": 45,
+      "median_uncached_http_ms": 6429.222300001129
+    },
+    {
+      "mode": "scope",
+      "cohort": "controlled_typo",
+      "n": 20,
+      "hit1": 0.75,
+      "hit5": 0.95,
+      "mrr5": 0.85,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": null,
+      "ce_fraction": 0.6,
+      "uncached_n": 17,
+      "median_uncached_http_ms": 7487.355500001286
+    },
+    {
+      "mode": "scope",
+      "cohort": "contrast",
+      "n": 20,
+      "hit1": 0.75,
+      "hit5": 1.0,
+      "mrr5": 0.8366666666666667,
+      "coverage": 1.0,
+      "abstained": 0,
+      "contrast_precedes": 2,
+      "ce_fraction": 0.5,
+      "uncached_n": 16,
+      "median_uncached_http_ms": 1910.6535499995516
+    },
+    {
+      "mode": "scope",
+      "cohort": "scope_probe",
+      "n": 20,
+      "hit1": null,
+      "hit5": null,
+      "mrr5": null,
+      "coverage": 0.2,
+      "abstained": 16,
+      "contrast_precedes": null,
+      "ce_fraction": 1.0,
+      "uncached_n": 17,
+      "median_uncached_http_ms": 6769.593299999542
+    },
+    {
+      "mode": "scope",
+      "cohort": "positive_all",
+      "n": 90,
+      "hit1": 0.7222222222222222,
+      "hit5": 0.9777777777777777,
+      "mrr5": 0.835925925925926,
+      "coverage": 0.9888888888888889,
+      "abstained": 1,
+      "contrast_precedes": null,
+      "ce_fraction": 0.5444444444444444,
+      "uncached_n": 78,
+      "median_uncached_http_ms": 6372.217400001318
+    }
+  ],
+  "api_checks": [
+    {
+      "name": "status / neural readiness",
+      "status": "PASS",
+      "detail": "94,385 records; V15 ready and guardrail enabled"
+    },
+    {
+      "name": "/api/metrics",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/ablation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/errors",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/eda",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/filters",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/sql/queries",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v8/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v9/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v10/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v11/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v12/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v13/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v14/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "/api/v15/evaluation",
+      "status": "PASS",
+      "detail": "payload available"
+    },
+    {
+      "name": "EDA totals",
+      "status": "PASS",
+      "detail": "{'clean_pairs': 94385, 'domains': 565, 'masked': 560, 'raw_pairs': 102373, 'raw_pages': 19002}"
+    },
+    {
+      "name": "SQL presets",
+      "status": "PASS",
+      "detail": "11 read-only presets executed"
+    },
+    {
+      "name": "empty q rejected",
+      "status": "PASS",
+      "detail": "422"
+    },
+    {
+      "name": "k outside range rejected",
+      "status": "PASS",
+      "detail": "422"
+    },
+    {
+      "name": "unknown SQL rejected",
+      "status": "PASS",
+      "detail": "404"
+    },
+    {
+      "name": "unknown method rejected",
+      "status": "PASS",
+      "detail": "400"
+    },
+    {
+      "name": "frontend static build",
+      "status": "PASS",
+      "detail": "2 built assets served (not visual QA)"
+    },
+    {
+      "name": "PDF route",
+      "status": "PASS",
+      "detail": "267244"
+    },
+    {
+      "name": "Swagger schema",
+      "status": "PASS",
+      "detail": "21"
+    },
+    {
+      "name": "query suggestions",
+      "status": "PASS",
+      "detail": "6"
+    },
+    {
+      "name": "spelling",
+      "status": "PASS",
+      "detail": "True"
+    },
+    {
+      "name": "k=5",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "name": "k=10",
+      "status": "PASS",
+      "detail": "10"
+    },
+    {
+      "name": "k=20",
+      "status": "PASS",
+      "detail": "20"
+    },
+    {
+      "name": "domain filter / strict",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "name": "topic filter",
+      "status": "PASS",
+      "detail": "5"
+    },
+    {
+      "name": "faq.sqlite integrity",
+      "status": "PASS",
+      "detail": "SQLite quick_check=ok"
+    },
+    {
+      "name": "warehouse.sqlite integrity",
+      "status": "PASS",
+      "detail": "SQLite quick_check=ok"
+    }
+  ],
+  "hashes_unchanged": true,
+  "limitations": "Frozen post-V15 corpus-grounded diagnostic; not independently human-authored or verified. 20 typos share 20 natural targets. Contrast labels are anchor IDs, not exclusive relevance. Scope absence not established.",
+  "scope_policy": {
+    "schema": 1,
+    "v15_config_sha256": "d472ee7aa74dd25a341bed4a39c2b79e04cae564d3fde4bd277d80beee9ff38b",
+    "gate_code_sha256": "2b6733362aaf016f6dce8b5a42998128d228896e1855485d7e504f20db5be5ec",
+    "selected": {
+      "kind": "joint",
+      "q_min": 0.65,
+      "anchor_min": 0.15,
+      "q_strong": 0.75,
+      "support_min": 0.55
+    },
+    "dev_n": 58,
+    "cal_n": 12,
+    "dev_baseline_accepted": 57,
+    "dev_lost": 0,
+    "baseline_cal_rejected": 6,
+    "cal_rejected": 7,
+    "calibration_improved": true,
+    "limitations": "Constructed scope challenges, not verified negatives; no guarantee on new queries. Reject-only gate preserves every baseline accepted development query. No final benchmark used."
+  },
+  "semantic_judgment": "PENDING: inspect ILGILILIK_INCELEME.html. Human grades are not inferred from exact IDs.",
+  "timing_note": "HTTP round-trip measured with a local running API; first request may already have warm models. Cached requests are excluded from uncached timing. No benchmark score was used to tune config."
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "db_sha256": "b8660732185b0b6d2b65ec262274110b6321944013491b5209337d20c66a79a6",
+  "index_manifest_sha256": "a76eddc655e420da172197d04acc3c7dab231f1952edcc16b2a67007fa7b12d2",
+  "features": [
+    "dense_scaled",
+    "question_char",
+    "question_word",
+    "local_question",
+    "type_agreement",
+    "intent_conflict",
+    "exact_question"
+  ],
+  "candidate_limits": [
+    100,
+    40,
+    40
+  ],
+  "setting": {
+    "id": "blend_0.10_penalty_0.000",
+    "weights": [
+      0.9,
+      0.045000000000000005,
+      0.025,
+      0.03,
+      0.0,
+      -0.0,
+      0.08
+    ]
+  },
+  "dev_guardrails_met": false,
+  "support_kind": "dense_local",
+  "threshold": 0.61,
+  "selected_on": "weak train labels for learned coefficients; weak valid labels for model selection; constructed calibration scope probes for support threshold"
+}

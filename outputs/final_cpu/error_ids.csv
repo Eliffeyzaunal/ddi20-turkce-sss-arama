@@ -1,0 +1,201 @@
+method,scope,doc_id,page_id,domain,candidates,rank_first,top1_doc_id,hit1,hit5,hit10,hit100,mrr10,ndcg10
+TF-IDF 1 gram,global,92438,16852232,hopi.com.tr,94385,0,93075,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92442,16852232,hopi.com.tr,94385,0,93832,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92445,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92451,16852232,hopi.com.tr,94385,0,14566,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92456,16852232,hopi.com.tr,94385,0,92542,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92457,16852232,hopi.com.tr,94385,0,92859,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92458,16852232,hopi.com.tr,94385,0,2175,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92459,16852232,hopi.com.tr,94385,0,17040,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92460,16852232,hopi.com.tr,94385,0,2175,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92461,16852232,hopi.com.tr,94385,0,92434,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92462,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92463,16852232,hopi.com.tr,94385,0,92486,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92464,16852232,hopi.com.tr,94385,0,92518,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92465,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92466,16852232,hopi.com.tr,94385,0,88404,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92467,16852232,hopi.com.tr,94385,0,92493,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92474,16852232,hopi.com.tr,94385,0,92493,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92477,16852232,hopi.com.tr,94385,0,12675,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92498,16852232,hopi.com.tr,94385,0,92541,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,global,92499,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92464,16852232,hopi.com.tr,149,0,92518,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92474,16852232,hopi.com.tr,149,0,92493,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92477,16852232,hopi.com.tr,149,0,92480,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92498,16852232,hopi.com.tr,149,0,92541,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92500,16852232,hopi.com.tr,149,0,92490,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92501,16852232,hopi.com.tr,149,0,92554,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92508,16852232,hopi.com.tr,149,0,92520,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92514,16852232,hopi.com.tr,149,0,92437,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92548,16852232,hopi.com.tr,149,0,92446,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92549,16852232,hopi.com.tr,149,0,92428,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92551,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92554,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92562,16852232,hopi.com.tr,149,0,92541,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92563,16852232,hopi.com.tr,149,0,92546,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92570,16852232,hopi.com.tr,149,0,92452,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92573,16852232,hopi.com.tr,149,0,92444,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92650,10242321,sigortaladim.com,148,0,92606,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92670,10242321,sigortaladim.com,148,0,92664,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92673,10242321,sigortaladim.com,148,0,92653,0,0,0,0,0.0,0.0
+TF-IDF 1 gram,page,92678,10242321,sigortaladim.com,148,0,92690,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92438,16852232,hopi.com.tr,94385,0,9079,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92442,16852232,hopi.com.tr,94385,0,875,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92445,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92451,16852232,hopi.com.tr,94385,0,27948,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92456,16852232,hopi.com.tr,94385,0,92542,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92457,16852232,hopi.com.tr,94385,0,92859,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92458,16852232,hopi.com.tr,94385,0,83389,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92459,16852232,hopi.com.tr,94385,0,90532,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92460,16852232,hopi.com.tr,94385,0,83389,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92461,16852232,hopi.com.tr,94385,0,92434,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92462,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92463,16852232,hopi.com.tr,94385,0,92486,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92464,16852232,hopi.com.tr,94385,0,92518,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92465,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92466,16852232,hopi.com.tr,94385,0,88404,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92467,16852232,hopi.com.tr,94385,0,92574,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92471,16852232,hopi.com.tr,94385,0,92574,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92474,16852232,hopi.com.tr,94385,0,92574,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92477,16852232,hopi.com.tr,94385,0,7312,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,global,92498,16852232,hopi.com.tr,94385,0,92470,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92464,16852232,hopi.com.tr,149,0,92518,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92474,16852232,hopi.com.tr,149,0,92574,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92477,16852232,hopi.com.tr,149,0,92480,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92498,16852232,hopi.com.tr,149,0,92470,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92500,16852232,hopi.com.tr,149,0,92471,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92501,16852232,hopi.com.tr,149,0,92554,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92508,16852232,hopi.com.tr,149,0,92520,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92514,16852232,hopi.com.tr,149,0,92437,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92548,16852232,hopi.com.tr,149,0,92446,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92549,16852232,hopi.com.tr,149,0,92428,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92551,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92554,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92562,16852232,hopi.com.tr,149,0,92541,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92563,16852232,hopi.com.tr,149,0,92546,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92573,16852232,hopi.com.tr,149,0,92498,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92650,10242321,sigortaladim.com,148,0,92655,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92670,10242321,sigortaladim.com,148,0,92664,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92673,10242321,sigortaladim.com,148,0,92675,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92678,10242321,sigortaladim.com,148,0,92634,0,0,0,0,0.0,0.0
+TF-IDF 1-2 gram,page,92689,10242321,sigortaladim.com,148,0,92703,0,0,0,0,0.0,0.0
+Character N-gram,global,92442,16852232,hopi.com.tr,94385,0,11606,0,0,0,0,0.0,0.0
+Character N-gram,global,92452,16852232,hopi.com.tr,94385,0,92563,0,0,0,0,0.0,0.0
+Character N-gram,global,92456,16852232,hopi.com.tr,94385,0,92482,0,0,0,0,0.0,0.0
+Character N-gram,global,92459,16852232,hopi.com.tr,94385,0,65995,0,0,0,0,0.0,0.0
+Character N-gram,global,92462,16852232,hopi.com.tr,94385,0,92564,0,0,0,0,0.0,0.0
+Character N-gram,global,92464,16852232,hopi.com.tr,94385,0,92476,0,0,0,0,0.0,0.0
+Character N-gram,global,92465,16852232,hopi.com.tr,94385,0,92482,0,0,0,0,0.0,0.0
+Character N-gram,global,92467,16852232,hopi.com.tr,94385,0,92546,0,0,0,0,0.0,0.0
+Character N-gram,global,92471,16852232,hopi.com.tr,94385,0,92465,0,0,0,0,0.0,0.0
+Character N-gram,global,92498,16852232,hopi.com.tr,94385,0,92480,0,0,0,0,0.0,0.0
+Character N-gram,global,92499,16852232,hopi.com.tr,94385,0,92471,0,0,0,0,0.0,0.0
+Character N-gram,global,92501,16852232,hopi.com.tr,94385,0,92554,0,0,0,0,0.0,0.0
+Character N-gram,global,92535,16852232,hopi.com.tr,94385,0,92473,0,0,0,0,0.0,0.0
+Character N-gram,global,92551,16852232,hopi.com.tr,94385,0,89695,0,0,0,0,0.0,0.0
+Character N-gram,global,92554,16852232,hopi.com.tr,94385,0,92553,0,0,0,0,0.0,0.0
+Character N-gram,global,92556,16852232,hopi.com.tr,94385,0,92889,0,0,0,0,0.0,0.0
+Character N-gram,global,92562,16852232,hopi.com.tr,94385,0,92551,0,0,0,0,0.0,0.0
+Character N-gram,global,92565,16852232,hopi.com.tr,94385,0,92450,0,0,0,0,0.0,0.0
+Character N-gram,global,92579,10242321,sigortaladim.com,94385,0,1231,0,0,0,0,0.0,0.0
+Character N-gram,global,92587,10242321,sigortaladim.com,94385,0,92695,0,0,0,0,0.0,0.0
+Character N-gram,page,92442,16852232,hopi.com.tr,149,0,92466,0,0,0,0,0.0,0.0
+Character N-gram,page,92456,16852232,hopi.com.tr,149,0,92482,0,0,0,0,0.0,0.0
+Character N-gram,page,92498,16852232,hopi.com.tr,149,0,92480,0,0,0,0,0.0,0.0
+Character N-gram,page,92501,16852232,hopi.com.tr,149,0,92554,0,0,0,0,0.0,0.0
+Character N-gram,page,92554,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+Character N-gram,page,92640,10242321,sigortaladim.com,148,0,92636,0,0,0,0,0.0,0.0
+Character N-gram,page,92670,10242321,sigortaladim.com,148,0,92705,0,0,0,0,0.0,0.0
+Character N-gram,page,92678,10242321,sigortaladim.com,148,0,92595,0,0,0,0,0.0,0.0
+Character N-gram,page,92704,10242321,sigortaladim.com,148,0,92707,0,0,0,0,0.0,0.0
+BM25,global,92438,16852232,hopi.com.tr,94385,0,93038,0,0,0,0,0.0,0.0
+BM25,global,92442,16852232,hopi.com.tr,94385,0,13473,0,0,0,0,0.0,0.0
+BM25,global,92445,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+BM25,global,92451,16852232,hopi.com.tr,94385,0,65729,0,0,0,0,0.0,0.0
+BM25,global,92456,16852232,hopi.com.tr,94385,0,92482,0,0,0,0,0.0,0.0
+BM25,global,92458,16852232,hopi.com.tr,94385,0,92457,0,0,0,0,0.0,0.0
+BM25,global,92459,16852232,hopi.com.tr,94385,0,92457,0,0,0,0,0.0,0.0
+BM25,global,92460,16852232,hopi.com.tr,94385,0,83389,0,0,0,0,0.0,0.0
+BM25,global,92461,16852232,hopi.com.tr,94385,0,92434,0,0,0,0,0.0,0.0
+BM25,global,92462,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+BM25,global,92463,16852232,hopi.com.tr,94385,0,92486,0,0,0,0,0.0,0.0
+BM25,global,92464,16852232,hopi.com.tr,94385,0,92518,0,0,0,0,0.0,0.0
+BM25,global,92465,16852232,hopi.com.tr,94385,0,92545,0,0,0,0,0.0,0.0
+BM25,global,92466,16852232,hopi.com.tr,94385,0,89698,0,0,0,0,0.0,0.0
+BM25,global,92467,16852232,hopi.com.tr,94385,0,92478,0,0,0,0,0.0,0.0
+BM25,global,92474,16852232,hopi.com.tr,94385,0,92478,0,0,0,0,0.0,0.0
+BM25,global,92477,16852232,hopi.com.tr,94385,0,92489,0,0,0,0,0.0,0.0
+BM25,global,92498,16852232,hopi.com.tr,94385,0,92541,0,0,0,0,0.0,0.0
+BM25,global,92499,16852232,hopi.com.tr,94385,0,92471,0,0,0,0,0.0,0.0
+BM25,global,92500,16852232,hopi.com.tr,94385,0,92471,0,0,0,0,0.0,0.0
+BM25,page,92464,16852232,hopi.com.tr,149,0,92518,0,0,0,0,0.0,0.0
+BM25,page,92474,16852232,hopi.com.tr,149,0,92478,0,0,0,0,0.0,0.0
+BM25,page,92477,16852232,hopi.com.tr,149,0,92489,0,0,0,0,0.0,0.0
+BM25,page,92498,16852232,hopi.com.tr,149,0,92541,0,0,0,0,0.0,0.0
+BM25,page,92500,16852232,hopi.com.tr,149,0,92471,0,0,0,0,0.0,0.0
+BM25,page,92501,16852232,hopi.com.tr,149,0,92554,0,0,0,0,0.0,0.0
+BM25,page,92508,16852232,hopi.com.tr,149,0,92520,0,0,0,0,0.0,0.0
+BM25,page,92514,16852232,hopi.com.tr,149,0,92437,0,0,0,0,0.0,0.0
+BM25,page,92548,16852232,hopi.com.tr,149,0,92446,0,0,0,0,0.0,0.0
+BM25,page,92549,16852232,hopi.com.tr,149,0,92428,0,0,0,0,0.0,0.0
+BM25,page,92551,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+BM25,page,92554,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+BM25,page,92562,16852232,hopi.com.tr,149,0,92541,0,0,0,0,0.0,0.0
+BM25,page,92563,16852232,hopi.com.tr,149,0,92530,0,0,0,0,0.0,0.0
+BM25,page,92573,16852232,hopi.com.tr,149,0,92444,0,0,0,0,0.0,0.0
+BM25,page,92650,10242321,sigortaladim.com,148,0,92606,0,0,0,0,0.0,0.0
+BM25,page,92670,10242321,sigortaladim.com,148,0,92685,0,0,0,0,0.0,0.0
+BM25,page,92673,10242321,sigortaladim.com,148,0,92599,0,0,0,0,0.0,0.0
+BM25,page,92678,10242321,sigortaladim.com,148,0,92634,0,0,0,0,0.0,0.0
+BM25,page,92689,10242321,sigortaladim.com,148,0,92703,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92442,16852232,hopi.com.tr,94385,0,605,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92456,16852232,hopi.com.tr,94385,0,92482,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92459,16852232,hopi.com.tr,94385,0,92457,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92462,16852232,hopi.com.tr,94385,0,841,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92464,16852232,hopi.com.tr,94385,0,92518,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92465,16852232,hopi.com.tr,94385,0,92545,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92467,16852232,hopi.com.tr,94385,0,92478,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92471,16852232,hopi.com.tr,94385,0,1878,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92498,16852232,hopi.com.tr,94385,0,92480,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92499,16852232,hopi.com.tr,94385,0,92471,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92501,16852232,hopi.com.tr,94385,0,92554,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92535,16852232,hopi.com.tr,94385,0,92473,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92537,16852232,hopi.com.tr,94385,0,92859,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92551,16852232,hopi.com.tr,94385,0,92553,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92554,16852232,hopi.com.tr,94385,0,92553,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92556,16852232,hopi.com.tr,94385,0,92557,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92562,16852232,hopi.com.tr,94385,0,93353,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92565,16852232,hopi.com.tr,94385,0,92450,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92573,16852232,hopi.com.tr,94385,0,92859,0,0,0,0,0.0,0.0
+BM25+Char RRF,global,92587,10242321,sigortaladim.com,94385,0,92580,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92498,16852232,hopi.com.tr,149,0,92480,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92501,16852232,hopi.com.tr,149,0,92554,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92554,16852232,hopi.com.tr,149,0,92553,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92640,10242321,sigortaladim.com,148,0,92636,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92670,10242321,sigortaladim.com,148,0,92685,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92678,10242321,sigortaladim.com,148,0,92634,0,0,0,0,0.0,0.0
+BM25+Char RRF,page,92704,10242321,sigortaladim.com,148,0,92707,0,0,0,0,0.0,0.0
+Character N-gram,page,92467,16852232,hopi.com.tr,149,99,92546,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92467,16852232,hopi.com.tr,149,98,92478,0,0,0,1,0.0,0.0
+Character N-gram,page,92499,16852232,hopi.com.tr,149,97,92471,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92715,10242321,sigortaladim.com,148,93,92648,0,0,0,1,0.0,0.0
+Character N-gram,page,92739,6897346,gocekrentals.com,100,92,92750,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92456,16852232,hopi.com.tr,149,91,92482,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92708,10242321,sigortaladim.com,148,90,92703,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92464,16852232,hopi.com.tr,149,88,92518,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92739,6897346,gocekrentals.com,100,85,92760,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92551,16852232,hopi.com.tr,149,84,92553,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92673,10242321,sigortaladim.com,148,83,92645,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92499,16852232,hopi.com.tr,149,80,92471,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92508,16852232,hopi.com.tr,149,80,92545,0,0,0,1,0.0,0.0
+Character N-gram,page,92676,10242321,sigortaladim.com,148,78,92616,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92562,16852232,hopi.com.tr,149,78,92494,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92758,6897346,gocekrentals.com,100,75,92761,0,0,0,1,0.0,0.0
+BM25+Char RRF,page,92477,16852232,hopi.com.tr,149,74,92480,0,0,0,1,0.0,0.0
+Character N-gram,page,92851,9983680,tipobet.info,75,71,92852,0,0,0,1,0.0,0.0
+Character N-gram,page,92465,16852232,hopi.com.tr,149,68,92482,0,0,0,1,0.0,0.0
+Character N-gram,page,92614,10242321,sigortaladim.com,148,67,92622,0,0,0,1,0.0,0.0
+Character N-gram,page,92758,6897346,gocekrentals.com,100,67,92761,0,0,0,1,0.0,0.0
+Character N-gram,page,92787,6897346,gocekrentals.com,100,66,92753,0,0,0,1,0.0,0.0
+Character N-gram,page,92630,10242321,sigortaladim.com,148,63,92633,0,0,0,1,0.0,0.0
+Character N-gram,page,92702,10242321,sigortaladim.com,148,62,92649,0,0,0,1,0.0,0.0

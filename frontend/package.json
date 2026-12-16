@@ -1,0 +1,27 @@
+{
+  "name": "ddi20-faq-studio",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.15.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "autoprefixer": "10.4.21",
+    "postcss": "8.5.35",
+    "tailwindcss": "3.4.17",
+    "vite": "6.4.6"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "raw_pages": 19002,
+  "raw_pairs": 102373,
+  "invalid_or_count_mismatch": 0,
+  "raw_cross_split_pairs": 15,
+  "raw_cross_split_questions": 40,
+  "source_files": [
+    {
+      "split": "train",
+      "file": "train.jsonl",
+      "sha256": "faeb169554822c5cc77b74b571d880bcf4f48de5f061be64d77d8441cd37e9e0",
+      "bytes": 24968841,
+      "pages": 18874,
+      "pairs": 100306
+    },
+    {
+      "split": "valid",
+      "file": "valid.jsonl",
+      "sha256": "0609436e21e58a278a1960f179a36bcb6a2bf168ef9c62094abf496a5e65fbf6",
+      "bytes": 988737,
+      "pages": 128,
+      "pairs": 2067
+    }
+  ],
+  "raw_duplicate_pairs": 7721,
+  "clean_pairs": 94385,
+  "clean_domains": 565,
+  "mask_matches": 750,
+  "masked_kept_rows": 560,
+  "answer_encoding_flag": 25,
+  "clean_duplicate_questions": 4904,
+  "etl_status": {
+    "kept": 94385,
+    "duplicate": 7670,
+    "mojibake_question": 172,
+    "non_tr_label": 146
+  },
+  "query_counts": {
+    "train": 58,
+    "test": 46,
+    "valid": 38
+  },
+  "query_domains": {
+    "test": 23,
+    "train": 33,
+    "valid": 20
+  },
+  "params": {
+    "bm25": [
+      0.8,
+      0.75
+    ],
+    "rrf_weights": [
+      1,
+      2,
+      0.5
+    ],
+    "ltr_C": 0.01,
+    "ltr_training_queries_with_positive": 53,
+    "ltr_training_rows": 14176,
+    "ltr_positives": 53,
+    "primary_validation_selected": "LTR",
+    "lsa_explained_variance": 0.4105515480041504
+  }
+}

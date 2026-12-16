@@ -1,0 +1,32 @@
+{
+  "completed": {
+    "TF-IDF 1 gram": [
+      "global",
+      "page"
+    ],
+    "TF-IDF 1-2 gram": [
+      "global",
+      "page"
+    ],
+    "Character N-gram": [
+      "global",
+      "page"
+    ],
+    "BM25": [
+      "global",
+      "page"
+    ],
+    "BM25+Char RRF": [
+      "global",
+      "page"
+    ]
+  },
+  "failures": [],
+  "elapsed_seconds": {
+    "TF-IDF 1 gram": 20.105143194000448,
+    "TF-IDF 1-2 gram": 24.483499312000276,
+    "Character N-gram": 29.18551770400063,
+    "BM25": 19.220922963000703,
+    "BM25+Char RRF": 0.4659325599996009
+  }
+}

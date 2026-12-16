@@ -1,0 +1,73 @@
+{
+  "timestamp_utc": "2026-12-12T16:13:21.818277+00:00",
+  "entry_keys": [
+    "index.html"
+  ],
+  "initial_static_js": {
+    "bytes": 181427,
+    "gzip_bytes": 57491
+  },
+  "all_emitted_js": {
+    "bytes": 676788,
+    "gzip_bytes": 197032
+  },
+  "lazy_only_js": {
+    "bytes": 495361,
+    "gzip_bytes": 139541
+  },
+  "initial_files": [
+    "assets/index-B9aPFF0f.js"
+  ],
+  "lazy_files": [
+    "assets/AdvancedSearch-CJY23Yq1.js",
+    "assets/BarChart-CSZBm8Lg.js",
+    "assets/ProductMonitor-Dr5mPsq1.js",
+    "assets/ResearchPages-CSXlucRX.js",
+    "assets/ResearchPerformance-CxNBb-Tm.js",
+    "assets/circle-check-B79CQLgk.js",
+    "assets/copy-n7aUSbDI.js",
+    "assets/generateCategoricalChart-C_MgDUSk.js"
+  ],
+  "files": {
+    "assets/AdvancedSearch-CJY23Yq1.js": {
+      "bytes": 31218,
+      "gzip_bytes": 9885
+    },
+    "assets/BarChart-CSZBm8Lg.js": {
+      "bytes": 318,
+      "gzip_bytes": 232
+    },
+    "assets/ProductMonitor-Dr5mPsq1.js": {
+      "bytes": 18903,
+      "gzip_bytes": 7288
+    },
+    "assets/ResearchPages-CSXlucRX.js": {
+      "bytes": 20078,
+      "gzip_bytes": 7028
+    },
+    "assets/ResearchPerformance-CxNBb-Tm.js": {
+      "bytes": 27691,
+      "gzip_bytes": 6303
+    },
+    "assets/circle-check-B79CQLgk.js": {
+      "bytes": 341,
+      "gzip_bytes": 268
+    },
+    "assets/copy-n7aUSbDI.js": {
+      "bytes": 400,
+      "gzip_bytes": 302
+    },
+    "assets/generateCategoricalChart-C_MgDUSk.js": {
+      "bytes": 396412,
+      "gzip_bytes": 108235
+    },
+    "assets/index-B9aPFF0f.js": {
+      "bytes": 181427,
+      "gzip_bytes": 57491
+    }
+  },
+  "reference_old_single_bundle_kb": 669.3,
+  "reference_old_single_bundle_gzip_kb": 188.93,
+  "limitations": "Initial static JS graph from Vite manifest. Excludes CSS, HTML, subsequent dynamic imports, model and API latency. Previous single bundle size from recorded Vite console. Gzip measured separately, may differ slightly from Vite.",
+  "initial_raw_reduction_vs_reference_pct": 72.89
+}

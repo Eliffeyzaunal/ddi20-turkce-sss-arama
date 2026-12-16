@@ -1,0 +1,84 @@
+{
+  "logical_cpus": 12,
+  "baseline_threads": 6,
+  "tested_profiles": [
+    6,
+    4,
+    8
+  ],
+  "archive_run_id": "f733ee25099607de8f8cd54bd48f6a2f389c5c2d024163882be6873ebbd9e7df",
+  "frozen_identity_unchanged": true,
+  "query_ids": [
+    "N05",
+    "N04",
+    "N10",
+    "N06",
+    "T05",
+    "T02",
+    "C02a",
+    "O02"
+  ],
+  "rounds": 2,
+  "profiles": [
+    {
+      "threads": 6,
+      "attempted": 16,
+      "valid_identical": 16,
+      "ce_n": 8,
+      "no_ce_n": 8,
+      "overall_median_ms": 3648.63,
+      "ce_total_median_ms": 8567.101,
+      "ce_only_median_ms": 7290.366,
+      "no_ce_median_ms": 1277.276,
+      "eligible_sample": false,
+      "ce_total_paired_ratio": 1.0,
+      "ce_round_paired_ratios": [
+        1.0,
+        1.0
+      ],
+      "no_ce_paired_ratio": 1.0
+    },
+    {
+      "threads": 4,
+      "attempted": 16,
+      "valid_identical": 16,
+      "ce_n": 8,
+      "no_ce_n": 8,
+      "overall_median_ms": 4669.563,
+      "ce_total_median_ms": 10595.775,
+      "ce_only_median_ms": 9163.683,
+      "no_ce_median_ms": 1455.45,
+      "eligible_sample": false,
+      "ce_total_paired_ratio": 1.2608,
+      "ce_round_paired_ratios": [
+        1.2275,
+        1.2884
+      ],
+      "no_ce_paired_ratio": 1.1246
+    },
+    {
+      "threads": 8,
+      "attempted": 16,
+      "valid_identical": 16,
+      "ce_n": 8,
+      "no_ce_n": 8,
+      "overall_median_ms": 3365.858,
+      "ce_total_median_ms": 7763.665,
+      "ce_only_median_ms": 6592.1,
+      "no_ce_median_ms": 1224.718,
+      "eligible_sample": false,
+      "ce_total_paired_ratio": 0.8908,
+      "ce_round_paired_ratios": [
+        0.9035,
+        0.8774
+      ],
+      "no_ce_paired_ratio": 0.9448
+    }
+  ],
+  "complete": true,
+  "problem": null,
+  "candidate_for_full_regression": null,
+  "current_production_threads_unchanged": 6,
+  "selection_rule": "All 16 results match and are uncached with stable thread count; >=10% paired median CE-query wall-time improvement in each round and <=10% median no-CE slowdown.",
+  "limitations": "Direct synchronous Scope inference in a separate process for each profile, not HTTP or concurrent load. Warm-up excluded. Same 8 prepared queries twice, second order reversed. Profile order not randomized; thermal/background effects remain. Candidate selection is exploratory, not a production change. Full 110-query regression and live load retest required."
+}

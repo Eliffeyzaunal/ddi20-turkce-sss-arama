@@ -1,0 +1,25 @@
+{
+  "encoder": "ytu-ce-cosmos/turkish-e5-large",
+  "reranker": "ytu-ce-cosmos/modernbert-tr-reranker",
+  "max_length": 192,
+  "backend": "FAISS IndexFlatIP / NumPy",
+  "weights_included": false,
+  "identity": {
+    "v14": {
+      "v13": {
+        "db_sha256": "b8660732185b0b6d2b65ec262274110b6321944013491b5209337d20c66a79a6",
+        "answer_manifest_sha256": "a76eddc655e420da172197d04acc3c7dab231f1952edcc16b2a67007fa7b12d2",
+        "question_manifest_sha256": "b8864a9fba30f64efeca5382e84bb67b0bbbf4108e700bfd99e06478130efd18",
+        "v9_sha256": "31c20d7ac3741a2a7b6623c599fc9c6f70a91ffd88c8831385d6daf7e6de7be6",
+        "v10_sha256": "38e4cf21de27039cab3dd23e19b6b3c07cdd9837893d1963a0970910843ac013",
+        "v11_sha256": "d174f38ee81243599ceb820f3f234b0dac71b797c4d7fb94495b098036b4fbf5",
+        "v12_sha256": "263e77540fd4b2b39aa68a5b8d160c54cada59f196dda30c1506104eb69af89b",
+        "ce_identity": "a730f5155a943272eedebbea3d4016651676e73f654092ba6bbbe262cccbab11"
+      },
+      "v13_config_sha": "62eae48e62d626935c88635c306967d4e301fae311fcba147db4132d58024142",
+      "version": 1
+    },
+    "v14_config_sha": "f5858f2f73afcdd62ee2d51cf9265c0d7e89d5c39b9920d1566ad714783e73be",
+    "version": 1
+  }
+}

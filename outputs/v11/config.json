@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "db_sha256": "b8660732185b0b6d2b65ec262274110b6321944013491b5209337d20c66a79a6",
+  "index_manifest_sha256": "a76eddc655e420da172197d04acc3c7dab231f1952edcc16b2a67007fa7b12d2",
+  "v10_config_sha256": "38e4cf21de27039cab3dd23e19b6b3c07cdd9837893d1963a0970910843ac013",
+  "policy": {
+    "id": "v10_fallback",
+    "adaptive": false
+  },
+  "guardrails_met": true,
+  "support_kind": "semantic",
+  "threshold": 0.62,
+  "support_guardrails_met": true
+}

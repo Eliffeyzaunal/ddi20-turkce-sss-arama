@@ -1,0 +1,39 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.transformers_candidate/
+
+# Local data, weights and indexes
+private/
+data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.faiss
+*.index
+*.npy
+*.npz
+*.safetensors
+*.pth
+*.pt
+*.onnx
+models/*
+!models/manifest.json
+
+# Frontend build and dependencies
+node_modules/
+dist/
+
+# Local credentials and editor state
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.DS_Store
+Thumbs.db

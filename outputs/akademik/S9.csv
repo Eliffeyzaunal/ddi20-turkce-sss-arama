@@ -1,0 +1,4 @@
+method,n,top5,hit5,mrr
+BM25,200,133,0.665,0.54249
+Character N-gram,200,128,0.64,0.50411
+TF-IDF 1-2 gram,200,121,0.605,0.47053

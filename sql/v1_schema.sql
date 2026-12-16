@@ -1,0 +1,13 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE bronze_pages(source_split TEXT NOT NULL,page_id TEXT NOT NULL,domain TEXT,page_lang TEXT,declared_pairs INTEGER,actual_pairs INTEGER,PRIMARY KEY(source_split,page_id));
+CREATE TABLE bronze_faq(raw_id TEXT PRIMARY KEY,source_split TEXT,page_id TEXT,pair_index INTEGER,domain TEXT,page_lang TEXT,pair_lang TEXT,question TEXT,answer TEXT,FOREIGN KEY(source_split,page_id) REFERENCES bronze_pages(source_split,page_id));
+CREATE TABLE silver_faq(doc_id INTEGER PRIMARY KEY,raw_id TEXT NOT NULL UNIQUE REFERENCES bronze_faq(raw_id),source_split TEXT,page_id TEXT,pair_index INTEGER,domain TEXT,question TEXT,answer TEXT,question_norm TEXT,question_hash TEXT,question_words INTEGER,answer_words INTEGER,answer_encoding_flag INTEGER,mask_count INTEGER);
+CREATE TABLE etl_audit(raw_id TEXT PRIMARY KEY REFERENCES bronze_faq(raw_id),status TEXT NOT NULL,doc_id INTEGER REFERENCES silver_faq(doc_id),mask_count INTEGER);
+CREATE TABLE gold_faq(doc_id INTEGER PRIMARY KEY REFERENCES silver_faq(doc_id),question_norm TEXT,question_words INTEGER,answer_words INTEGER);
+CREATE TABLE gold_queries(query_id TEXT PRIMARY KEY,query TEXT,domain TEXT,eval_split TEXT,review_status TEXT);
+CREATE TABLE gold_relevance(query_id TEXT REFERENCES gold_queries(query_id),doc_id INTEGER REFERENCES gold_faq(doc_id),PRIMARY KEY(query_id,doc_id));
+CREATE TABLE gold_results(query_id TEXT REFERENCES gold_queries(query_id),eval_split TEXT,method TEXT,rank INTEGER,doc_id INTEGER REFERENCES gold_faq(doc_id),score REAL,known_relevant INTEGER,PRIMARY KEY(query_id,method,rank));
+CREATE TABLE gold_query_metrics(query_id TEXT REFERENCES gold_queries(query_id),eval_split TEXT,method TEXT,target_rank_10 INTEGER,hit1 INTEGER,hit5 INTEGER,hit10 INTEGER,mrr10 REAL,ndcg10 REAL,PRIMARY KEY(query_id,method));
+CREATE TABLE gold_metrics(eval_split TEXT,method TEXT,n INTEGER,hit1 REAL,hit5 REAL,hit10 REAL,mrr10 REAL,ndcg10 REAL,recall5_known_target REAL,PRIMARY KEY(eval_split,method));
+CREATE INDEX ix_silver_domain ON silver_faq(domain);
+CREATE INDEX ix_silver_qhash ON silver_faq(question_hash);

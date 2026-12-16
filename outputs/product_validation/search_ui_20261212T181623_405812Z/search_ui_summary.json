@@ -1,0 +1,90 @@
+{
+  "timestamp_utc": "20261212T181623_405812Z",
+  "test": "default_scope_and_search",
+  "pass": true,
+  "steps": [
+    {
+      "step": "launch_edge",
+      "pass": true
+    },
+    {
+      "step": "overview_ready",
+      "pass": true
+    },
+    {
+      "step": "search_navigation",
+      "pass": true
+    },
+    {
+      "step": "scope_option_available",
+      "pass": true
+    },
+    {
+      "step": "default_scope_selected",
+      "pass": true,
+      "selected_model": "Quality search V15 scope"
+    },
+    {
+      "step": "query_input",
+      "pass": true
+    },
+    {
+      "step": "product_search_post",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "step": "response_validation",
+      "pass": true,
+      "model": "Quality search V15 scope",
+      "result_count": 5,
+      "abstained": false,
+      "cache_hit": false,
+      "elapsed_ms": 42692.12680000055
+    },
+    {
+      "step": "results_rendered",
+      "pass": true
+    },
+    {
+      "step": "javascript_errors",
+      "pass": true
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "status": 200
+    }
+  ],
+  "js_errors": [],
+  "limits": "One real browser smoke query, no admin login, no corpus changes. Screenshots can contain public FAQ text; inspect before sharing.",
+  "search_http": {
+    "status": 200,
+    "method": "POST",
+    "query_in_url": false
+  },
+  "response": {
+    "model": "Quality search V15 scope",
+    "result_count": 5,
+    "abstained": false,
+    "cache_hit": false,
+    "elapsed_ms": 42692.12680000055
+  }
+}

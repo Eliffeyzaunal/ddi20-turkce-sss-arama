@@ -1,0 +1,48 @@
+{
+  "runtime_versions": {
+    "transformers": "5.27.0",
+    "huggingface_hub": "2.7.0",
+    "tokenizers": "0.23.3",
+    "sentence_transformers": "5.7.0",
+    "torch": "2.15.0+cpu"
+  },
+  "archive_run_id": "f733ee25099607de8f8cd54bd48f6a2f389c5c2d024163882be6873ebbd9e7df",
+  "frozen_identity_unchanged": true,
+  "mode_summaries": [
+    {
+      "mode": "scope",
+      "expected": 110,
+      "attempted": 110,
+      "valid": 110,
+      "identical": 110,
+      "cache_hits": 0,
+      "uncached": 110,
+      "median_uncached_inprocess_ms": 5585.025,
+      "complete": true,
+      "archive": {
+        "positive_n": 90,
+        "hit1_count": 65,
+        "hit5_count": 88,
+        "hit1": 0.7222222222222222,
+        "hit5": 0.9777777777777777,
+        "mrr5": 0.835925925925926,
+        "scope_probe_n": 20,
+        "scope_rejected": 16
+      },
+      "candidate": {
+        "positive_n": 90,
+        "hit1_count": 65,
+        "hit5_count": 88,
+        "hit1": 0.7222222222222222,
+        "hit5": 0.9777777777777777,
+        "mrr5": 0.835925925925926,
+        "scope_probe_n": 20,
+        "scope_rejected": 16
+      }
+    }
+  ],
+  "problem": null,
+  "complete": true,
+  "all_match": true,
+  "limitations": "Same prepared archived queries and exact target IDs; not independent human relevance. Real in-process ASGI inference, not HTTP network latency or production load. Cache flags retained; first uncached request can include model initialization. No training or archive overwrite."
+}

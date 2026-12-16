@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "check": "overview",
+      "pass": true
+    },
+    {
+      "check": "default_scope_and_search",
+      "pass": false,
+      "error_type": "Error"
+    },
+    {
+      "check": "admin_login_monitor",
+      "pass": true
+    },
+    {
+      "check": "corpus_view",
+      "pass": true
+    },
+    {
+      "check": "theme",
+      "pass": true
+    },
+    {
+      "check": "mobile",
+      "pass": true
+    }
+  ],
+  "js_errors": [],
+  "limitations": "Smoke test only; screenshots may contain source FAQ text; keep private."
+}
